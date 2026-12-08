@@ -1,2 +1,3 @@
-# ARA-LP02 — Professional diagnostics copy and download guide
-Base f42d3d7b3f7d480b5930d185fad42d9d4e2415a2; PR #2 confirmed merged. Public repository release list empty on inspection. Preserve shared shell scripts and all three image assets. Remove both hero buttons; add one section-two CTA with native modal, keyboard Escape and focus return, no network or diagnostic actions. Improve professional copy and roadmap cards; explicitly separate intended diagnostics from planned cleanup and drive recovery. No unverified release link, private paths or runtime controls. Retain constitutional safeguards and public knowledge directory. Source checks: unique anchors, hero has no button/link, one guide opener and closer, unchanged canonical shell scripts, no inline handlers; visual/mobile/modal and shell behavior pending owner verification. Existing PR #1 untouched. No desktop application modifications.
+# Public website change record
+
+Updated public website presentation and accessibility. Detailed development records are maintained separately.
